@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply bg-cream text-ink;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply font-sans antialiased;
+    overscroll-behavior: none;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-ink text-cream px-6 py-3 rounded-full font-medium tracking-wide
+           transition-all duration-200 hover:bg-gold hover:text-ink
+           active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-ghost {
+    @apply border border-stone text-stone px-5 py-2.5 rounded-full font-medium
+           transition-all duration-200 hover:border-ink hover:text-ink
+           active:scale-95;
+  }
+
+  .card {
+    @apply bg-mist rounded-2xl p-5 border border-transparent;
+  }
+
+  .card-gold {
+    @apply card border-gold/30;
+  }
+}
+
+@keyframes figureEight {
+  0%   { transform: translate(0, 0) rotate(0deg); }
+  12%  { transform: translate(20px, -15px) rotate(90deg); }
+  25%  { transform: translate(0, -25px) rotate(180deg); }
+  37%  { transform: translate(-20px, -15px) rotate(270deg); }
+  50%  { transform: translate(0, 0) rotate(360deg); }
+  62%  { transform: translate(20px, 15px) rotate(450deg); }
+  75%  { transform: translate(0, 25px) rotate(540deg); }
+  87%  { transform: translate(-20px, 15px) rotate(630deg); }
+  100% { transform: translate(0, 0) rotate(720deg); }
+}
+
+.animate-figure-eight {
+  animation: figureEight 4s ease-in-out infinite;
+}

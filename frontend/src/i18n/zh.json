@@ -1,0 +1,112 @@
+{
+  "app": {
+    "name": "Looomyn 風水",
+    "tagline": "AI驱动风水分析"
+  },
+  "nav": {
+    "analyze": "开始分析",
+    "setupCompass": "设置罗盘"
+  },
+  "landing": {
+    "hero": "每个空间的和谐",
+    "heroSub": "拍摄·感应·改变。获得AI驱动的个性化风水建议。",
+    "cta": "开始分析",
+    "setupFirst": "首先设置家居罗盘",
+    "feature1Title": "照片+罗盘",
+    "feature1Desc": "拍摄空间照片，使用手机内置传感器捕捉罗盘方向。",
+    "feature2Title": "AI分析",
+    "feature2Desc": "Claude根据风水原则分析光线、气流、元素和摆放方式。",
+    "feature3Title": "个性化建议",
+    "feature3Desc": "根据您空间的朝向和房间类型，获得双语定制建议。"
+  },
+  "masterCompass": {
+    "title": "家居中心罗盘",
+    "subtitle": "一次性设置——建立家居方位参考",
+    "step1Title": "前往家居中心",
+    "step1Desc": "站在尽可能接近家居中心的位置。",
+    "calibrateTitle": "校准罗盘",
+    "calibrateDesc": "将手机做8字形运动，以消除磁场干扰。",
+    "calibrateCta": "已完成——继续",
+    "flatTitle": "将手机平放",
+    "flatDesc": "将手机正面朝上放在水平表面上。稳定后罗盘将自动捕捉。",
+    "capturing": "正在捕捉…",
+    "captured": "方向已捕捉",
+    "capturedDesc": "您的家居主罗盘方向已设置。",
+    "recapture": "重新捕捉",
+    "continue": "开始房间分析",
+    "alreadySet": "主方向已设置"
+  },
+  "analyze": {
+    "title": "房间分析",
+    "step": "第{{current}}步，共{{total}}步",
+    "step1Title": "拍摄照片",
+    "step1Desc": "拍摄您的空间——尽量捕捉整个房间，以便AI进行最佳分析。",
+    "step1Cta": "拍摄/上传照片",
+    "step1CtaMobile": "打开相机",
+    "replacePhoto": "重新拍摄",
+    "step2Title": "捕捉房间方向",
+    "step2Desc": "将手机平放在此房间中。稳定后罗盘将自动捕捉。",
+    "step3Title": "选择房间类型",
+    "step4Title": "分析",
+    "analyzeCta": "开始分析",
+    "analyzing": "正在分析您的空间…",
+    "roomTypes": {
+      "bedroom": "卧室",
+      "living_room": "客厅",
+      "kitchen": "厨房",
+      "office": "办公室",
+      "entrance": "入口",
+      "bathroom": "浴室"
+    }
+  },
+  "compass": {
+    "direction": {
+      "N": "北",
+      "NE": "东北",
+      "E": "东",
+      "SE": "东南",
+      "S": "南",
+      "SW": "西南",
+      "W": "西",
+      "NW": "西北"
+    },
+    "flat": "水平——就绪",
+    "tiltToFlat": "将手机平放以捕捉方向",
+    "captured": "方向已锁定",
+    "relocking": "重新捕捉",
+    "permissionNeeded": "罗盘权限",
+    "permissionDesc": "此应用需要访问您设备的罗盘传感器。",
+    "permissionCta": "允许访问罗盘",
+    "notSupported": "此设备不支持罗盘。",
+    "manualEntry": "手动输入角度",
+    "degrees": "{{degrees}}°"
+  },
+  "results": {
+    "title": "风水分析",
+    "score": "和谐分数",
+    "element": "主导元素",
+    "energyFlow": "气场流动",
+    "positives": "有利因素",
+    "improvements": "待改进之处",
+    "recommendations": "具体建议",
+    "priority": "优先级{{n}}",
+    "cost": {
+      "free": "免费",
+      "low": "低成本",
+      "medium": "中等成本",
+      "high": "需要投入"
+    },
+    "severity": {
+      "low": "轻微",
+      "medium": "中等",
+      "high": "重要"
+    },
+    "analyzeAnother": "分析另一个房间",
+    "share": "分享结果"
+  },
+  "error": {
+    "generic": "出现错误，请重试。",
+    "noInternet": "无网络连接，请检查网络后重试。",
+    "retry": "重试"
+  }
+}

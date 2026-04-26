@@ -1,0 +1,112 @@
+{
+  "app": {
+    "name": "Looomyn 風水",
+    "tagline": "AI-Powered Feng Shui Analysis"
+  },
+  "nav": {
+    "analyze": "Analyze",
+    "setupCompass": "Set Up Compass"
+  },
+  "landing": {
+    "hero": "Harmony in Every Space",
+    "heroSub": "Point. Capture. Transform. Get personalized feng shui guidance powered by AI.",
+    "cta": "Start Analysis",
+    "setupFirst": "Set Up Home Compass First",
+    "feature1Title": "Photo + Compass",
+    "feature1Desc": "Take a photo of your space and capture compass direction using your phone's built-in sensor.",
+    "feature2Title": "AI Analysis",
+    "feature2Desc": "Claude analyzes light, flow, elements, and placement against feng shui principles.",
+    "feature3Title": "Personal Guidance",
+    "feature3Desc": "Receive bilingual recommendations tailored to your space's orientation and room type."
+  },
+  "masterCompass": {
+    "title": "Home Center Compass",
+    "subtitle": "One-time setup — establishes your home's directional reference",
+    "step1Title": "Go to the Center of Your Home",
+    "step1Desc": "Stand as close to the center of your home as possible.",
+    "calibrateTitle": "Calibrate Your Compass",
+    "calibrateDesc": "Move your phone in a figure-8 pattern to clear magnetic interference.",
+    "calibrateCta": "I've Done It — Continue",
+    "flatTitle": "Lay Phone Flat",
+    "flatDesc": "Place your phone face-up on a flat horizontal surface. The compass will capture automatically when stable.",
+    "capturing": "Capturing…",
+    "captured": "Direction Captured",
+    "capturedDesc": "Your home's master compass direction has been set.",
+    "recapture": "Recapture",
+    "continue": "Begin Room Analysis",
+    "alreadySet": "Master direction already set"
+  },
+  "analyze": {
+    "title": "Room Analysis",
+    "step": "Step {{current}} of {{total}}",
+    "step1Title": "Take a Photo",
+    "step1Desc": "Photograph your space — capture the full room to give AI the best view.",
+    "step1Cta": "Take Photo / Upload",
+    "step1CtaMobile": "Open Camera",
+    "replacePhoto": "Replace Photo",
+    "step2Title": "Capture Room Direction",
+    "step2Desc": "Lay your phone flat in this room. The compass will auto-capture when stable.",
+    "step3Title": "Select Room Type",
+    "step4Title": "Analyze",
+    "analyzeCta": "Analyze 分析",
+    "analyzing": "Analyzing your space…",
+    "roomTypes": {
+      "bedroom": "Bedroom",
+      "living_room": "Living Room",
+      "kitchen": "Kitchen",
+      "office": "Office",
+      "entrance": "Entrance",
+      "bathroom": "Bathroom"
+    }
+  },
+  "compass": {
+    "direction": {
+      "N": "North",
+      "NE": "Northeast",
+      "E": "East",
+      "SE": "Southeast",
+      "S": "South",
+      "SW": "Southwest",
+      "W": "West",
+      "NW": "Northwest"
+    },
+    "flat": "Flat — Ready",
+    "tiltToFlat": "Lay phone flat to capture",
+    "captured": "Direction locked",
+    "relocking": "Recapture",
+    "permissionNeeded": "Compass Permission",
+    "permissionDesc": "This app needs access to your device's compass sensor.",
+    "permissionCta": "Allow Compass Access",
+    "notSupported": "Compass not available on this device.",
+    "manualEntry": "Enter degrees manually",
+    "degrees": "{{degrees}}°"
+  },
+  "results": {
+    "title": "Feng Shui Analysis",
+    "score": "Harmony Score",
+    "element": "Dominant Element",
+    "energyFlow": "Energy Flow",
+    "positives": "Positive Elements",
+    "improvements": "Areas to Improve",
+    "recommendations": "Recommendations",
+    "priority": "Priority {{n}}",
+    "cost": {
+      "free": "Free",
+      "low": "Low cost",
+      "medium": "Medium cost",
+      "high": "Investment"
+    },
+    "severity": {
+      "low": "Minor",
+      "medium": "Moderate",
+      "high": "Important"
+    },
+    "analyzeAnother": "Analyze Another Room",
+    "share": "Share Results"
+  },
+  "error": {
+    "generic": "Something went wrong. Please try again.",
+    "noInternet": "No connection — check your network and retry.",
+    "retry": "Retry"
+  }
+}
